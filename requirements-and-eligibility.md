@@ -20,7 +20,7 @@ Every Hack Day must meet all of these requirements:
 * **Collect every presenting team's project in OrganizerHQ.** Every team presenting a project must submit it through OrganizerHQ. Teams must additionally select each eligible partner challenge they are entering.
 * **Present the MLH opening material.** Show the short prerecorded presentation and the partner information assigned to your event.
 * **Follow the MLH Code of Conduct.** Share the [MLH Code of Conduct](https://github.com/MLH/mlh-policies/blob/main/code-of-conduct.md) and make its reporting information available during the event.
-* **Complete event closeout.** Submit the required event summary, photos, winner records, and eligible receipts.
+* **Complete event closeout.** Verify check-ins, project submissions, and assigned partner winners in OrganizerHQ; upload event photos using the link provided for your event; and submit itemized receipts through Ramp if requesting reimbursement.
 
 {% hint style="warning" %}
 Do not substitute Devpost, a form, or another project platform for OrganizerHQ. You may use another tool as an optional judging aid, but the required projects and winners must still be recorded in OrganizerHQ.
@@ -75,5 +75,5 @@ Your Hack Day is program-complete when you can answer **yes** to every item:
 * [ ] Did each team select every eligible partner challenge it entered?
 * [ ] Did you mark every MLH partner prize winner and publish the project gallery before announcing results?
 * [ ] Did you present the required MLH and partner material?
-* [ ] Did you submit the event summary and required photos?
+* [ ] Did you upload the required event photos using your event's photo upload link?
 * [ ] Did you submit itemized receipts for any requested reimbursement?

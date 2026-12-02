@@ -66,7 +66,7 @@ Once the public gallery is correct:
 3. Announce each partner category and winning project exactly as recorded.
 4. Describe the prize using the information confirmed for your event; do not promise an unconfirmed format or delivery date.
 5. Take the closing and winner photos with the appropriate consent.
-6. Explain any event-summary or follow-up steps.
+6. Share the public project gallery and explain any participant follow-up steps.
 
 ## Before Organizers Leave
 
@@ -74,7 +74,7 @@ Once the public gallery is correct:
 * [ ] Every MLH partner challenge has the correct project marked **Winner**.
 * [ ] The gallery is public and has been checked.
 * [ ] Photos and receipts have been collected from the responsible organizers.
-* [ ] The event lead knows who will complete the event summary.
+* [ ] The event lead knows who will upload photos and check the remaining OrganizerHQ records.
 * [ ] The venue has been restored and all borrowed equipment returned.
 
-Continue to [Photos and Event Summary](photography.md), [Receipts and Reimbursement](../reimbursements.md), and [Prizes and Event Materials](../swag.md).
+Continue to [Event Photos and Closeout](photography.md), [Receipts and Reimbursement](../reimbursements.md), and [Prizes and Event Materials](../swag.md).

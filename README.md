@@ -41,7 +41,7 @@ Hack Days give communities a low-barrier way to build together:
 2. [Apply to host](apply-to-host.md) through OrganizerHQ.
 3. Plan a focused event using the [recommended Hack Day schedule](event-planning-guide/sample-schedules.md).
 4. Use OrganizerHQ for registrations, check-ins, every presenting team's project submission, and MLH partner prize winners.
-5. Complete the required [event closeout](event-planning-guide/photography.md), including photos, your event summary, and receipts.
+5. Complete the [event closeout](event-planning-guide/photography.md): verify OrganizerHQ check-ins, projects, and partner winners; upload event photos; and submit receipts if requesting reimbursement.
 
 {% hint style="info" %}
 **Ready to begin?** Review [Requirements and Eligibility](requirements-and-eligibility.md), then start your application.

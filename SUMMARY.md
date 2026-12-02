@@ -22,7 +22,7 @@
 
 ## Close Out Your Event
 
-* [Photos and Event Summary](event-planning-guide/photography.md)
+* [Event Photos and Closeout](event-planning-guide/photography.md)
 * [Receipts and Reimbursement](reimbursements.md)
 * [Prizes and Event Materials](swag.md)
 
