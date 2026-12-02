@@ -1,10 +1,10 @@
 ---
-description: Submit useful, consent-aware event photos and complete the Hack Day event summary.
+description: Upload consent-aware event photos and verify your Hack Day closeout records.
 ---
 
-# Photos and Event Summary
+# Event Photos and Closeout
 
-Assign one organizer to own event closeout before the Hack Day begins. That person should collect the photos, confirm OrganizerHQ records, and submit the event summary using the link or workflow in the event's onboarding materials.
+Assign one organizer to own event closeout before the Hack Day begins. That person should collect and upload the photos, confirm the OrganizerHQ records, and coordinate any reimbursement receipts.
 
 ## Before Taking Photos
 
@@ -31,24 +31,18 @@ Take a small, varied set of useful photos rather than hundreds of similar images
 * Heavy filters, watermarks, or effects
 * Screens or documents containing private attendee information
 
-## Complete the Event Summary
+## Upload Photos and Check Your Records
 
-Use the event-summary link or workflow provided in OrganizerHQ or your onboarding materials. Be ready to report:
+Upload your event photos using the private photo upload link in your event's approval or onboarding materials. If the link is missing or does not work, email [hackdays@mlh.io](mailto:hackdays@mlh.io) after the event so the team can help you use the correct gallery.
 
-* Checked-in attendance
-* Number of submitted projects
-* Partner categories and confirmed winners
-* A concise description of what happened
-* Highlights, challenges, and organizer feedback
-* Links or uploads for the requested event photos
+Check that in-person attendees are checked in, every presenting team has submitted a project, and winners for assigned MLH partner challenges are recorded in OrganizerHQ. Submit itemized receipts through Ramp if you are requesting reimbursement, following the deadline in your approval or onboarding materials.
 
-Submit the summary by the deadline in your onboarding materials. If you cannot find the form or deadline, email [hackdays@mlh.io](mailto:hackdays@mlh.io) immediately after the event.
+There is no separate event-summary form or narrative report to submit for standard Hack Day closeout. MLH uses the event records and uploaded photos to review completion. Reply to your organizer email thread if a record needs correction or you need help with a closeout step.
 
 ## Closeout Check
 
 * [ ] Every attendee check-in is complete in OrganizerHQ.
 * [ ] Every presenting team submitted a project.
 * [ ] Every MLH partner winner is confirmed in OrganizerHQ.
-* [ ] Photos follow the event's consent requirements.
-* [ ] The event summary has been submitted.
-* [ ] Itemized receipts have been passed to the person submitting them.
+* [ ] Consent-aware event photos have been uploaded using the link provided for this event.
+* [ ] Itemized receipts have been submitted through Ramp if requesting reimbursement.
