@@ -12,7 +12,7 @@ Reimbursement is available only for approved events that satisfy the [Hack Day r
 
 * Your Hack Day was approved by MLH, was free to attend, and took place entirely in person.
 * Each attendee was checked in through OrganizerHQ while physically present at the venue. Registrations, online participation, and advance or remote check-ins do not count.
-* You completed the required event closeout steps, including the event summary and photos.
+* Your OrganizerHQ check-ins, project submissions, and applicable partner winners are recorded, and the required event photos have been uploaded using your event's photo upload link.
 * Every requested expense is eligible, supported by a complete itemized receipt, and submitted through Ramp by the deadline in your approval or onboarding materials.
 
 {% hint style="warning" %}
