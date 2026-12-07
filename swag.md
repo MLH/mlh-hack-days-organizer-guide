@@ -13,12 +13,12 @@ Confirm:
 * The delivery address and receiving process
 * Whether MLH expects to ship an event pack
 * Which partner categories apply
-* Whether winners should expect physical prizes or digital gift cards
+* The prize format MLH expects for your event
 * Who will securely store and distribute any delivered materials
 
-When sharing prize details, use the format confirmed in your event onboarding materials.
+You can confirm which physical prizes you have, and how many, only after you receive and check your event pack. Wait until then to promise specific physical prizes to attendees.
 
-The relevant [partner program page](partner-details/partner-details/README.md) describes the prize normally expected for each category. Your event approval and onboarding materials take precedence if the available prize has changed.
+The relevant [partner program page](partner-details/partner-details/README.md) describes the prize normally expected for each category. Use your event approval and onboarding materials to understand what MLH expects to provide for your event.
 
 ## Event Materials
 
