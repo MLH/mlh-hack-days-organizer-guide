@@ -70,7 +70,7 @@ No. The maximum reimbursement is based on verified OrganizerHQ check-ins, capped
 
 ### Will Winners Receive Physical Prizes?
 
-Not always. Depending on availability and onboarding instructions, winners may receive digital gift cards instead. Do not promise a format until MLH confirms it for the event.
+Winners may receive digital gift cards depending on availability and your onboarding instructions. If MLH expects to send physical prizes, confirm which prizes and how many you have once you receive and check your event pack. See [Prizes and Event Materials](swag.md#before-the-event).
 
 ### What If a Prize or Reimbursement Is Delayed?
 
