@@ -20,7 +20,7 @@ A Hack Day must run for at least 3 hours and may not exceed 12 hours. Apply for 
 
 ### Can More Than 50 People Attend?
 
-Yes, if your venue and organizing team can safely support them. Reimbursement is capped at 50 verified OrganizerHQ check-ins even if more people attend.
+Yes, if your venue and organizing team can safely support them. The [reimbursement allowance](reimbursements.md#how-the-maximum-is-calculated) uses up to 50 eligible check-ins even if more people attend.
 
 ### Who Can Participate?
 
@@ -66,7 +66,7 @@ Do not declare an ineligible project simply to fill the category. Document the i
 
 ### Can We Spend the Full Allowance Regardless of Attendance?
 
-No. The maximum reimbursement is based on verified OrganizerHQ check-ins, capped at 50 hackers, and MLH cannot reimburse more than the approved, itemized amount actually spent. See [Receipts and Reimbursement](reimbursements.md).
+No. The [reimbursement allowance](reimbursements.md#how-the-maximum-is-calculated) is based on eligible check-ins and is limited to the approved, itemized amount actually spent.
 
 ### Will Winners Receive Physical Prizes?
 

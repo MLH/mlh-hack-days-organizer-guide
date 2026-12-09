@@ -4,7 +4,7 @@ description: Plan food and event spending within the Hack Day reimbursement allo
 
 # Food, Budget, and Reimbursements
 
-Plan spending for the number of people you realistically expect to attend, not the registration total. MLH reimbursement is based on verified OrganizerHQ check-ins, eligible spending, and the country-specific allowance for up to 50 hackers.
+Plan spending for the number of people you realistically expect to attend, not the registration total. MLH reimbursement depends on eligible spending and the [allowance based on eligible check-ins](../reimbursements.md#how-the-maximum-is-calculated).
 
 ## Plan Food and Beverages
 

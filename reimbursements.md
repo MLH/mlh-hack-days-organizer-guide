@@ -4,7 +4,7 @@ description: Submit itemized receipts and understand Hack Day reimbursement cond
 
 # Receipts and Reimbursement
 
-*Last reviewed: 24 September 2026.*
+*Last reviewed: 9 December 2026.*
 
 ## Before You Request Reimbursement
 
@@ -16,7 +16,7 @@ Reimbursement is available only for approved events that satisfy the [Hack Day r
 * Every requested expense is eligible, supported by a complete itemized receipt, and submitted through Ramp by the deadline in your approval or onboarding materials.
 
 {% hint style="warning" %}
-Your maximum reimbursement is the lower of your approved, itemized spending or your country's per-hacker rate multiplied by verified in-person OrganizerHQ check-ins, capped at 50 hackers. MLH cannot reimburse more than you spent.
+Your maximum reimbursement depends on your approved, itemized spending and the [eligible check-ins used to calculate your allowance](#how-the-maximum-is-calculated).
 {% endhint %}
 
 ## Submit Your Receipts
@@ -33,16 +33,18 @@ Food, snacks, and non-alcoholic beverages are always eligible. Other event expen
 
 ## How the Maximum Is Calculated
 
+We calculate your reimbursement cap using verified in-person OrganizerHQ check-ins from hackers and a small number of organizers. Judges and mentors count toward the cap only if MLH approves their inclusion before the event and they have verified in-person OrganizerHQ check-ins.
+
 MLH cannot reimburse more than the eligible amount actually spent. The maximum is the lower of:
 
 * Your total approved, itemized event expenses
-* The country-specific per-hacker rate multiplied by the number of verified OrganizerHQ check-ins, capped at 50 hackers
+* The country-specific per-hacker rate multiplied by the number of eligible check-ins, up to a total of 50
 
-For example, a US event with 30 verified check-ins has a maximum allowance of 210 USD. If it has 165 USD in approved, itemized expenses, the maximum reimbursement is 165 USD.
+For example, a US event with 30 eligible check-ins has a maximum allowance of 210 USD. If it has 165 USD in approved, itemized expenses, the maximum reimbursement is 165 USD.
 
 ## Find Your Reimbursement Rate
 
-Search by country and enter the expected number of verified OrganizerHQ check-ins. The calculator shows the country allowance; the final reimbursement is still limited to approved, itemized spending.
+Search by country and enter the expected number of [eligible check-ins](#how-the-maximum-is-calculated). The calculator shows the country allowance; the final reimbursement is still limited to approved, itemized spending.
 
 ```hack-day-reimbursement-rate
 ```
