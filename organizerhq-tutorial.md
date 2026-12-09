@@ -48,7 +48,7 @@ Track registration totals from **Registrations** in the event management dashboa
 5. Compare the checked-in count with the number of people in the room before the opening ceremony ends.
 
 {% hint style="warning" %}
-Reimbursement is based on verified OrganizerHQ check-ins, not registration totals or a separate attendance sheet.
+Use OrganizerHQ to verify [which check-ins count toward reimbursement](reimbursements.md#how-the-maximum-is-calculated). Registration totals and separate attendance sheets do not count.
 {% endhint %}
 
 ## Confirm the Event Challenges
