@@ -9,7 +9,7 @@ description: Create and complete a Hack Day application, then move into event ma
 Apply while your event is still at the idea stage. Submit your application at least one month before the proposed event date so MLH has time to review it and prepare any event materials.
 
 {% hint style="info" %}
-**Start your application:** [Apply to host a Hack Day](https://organize.mlh.com/host/hack-days).
+**Start your application:** [Apply to host a Hack Day](https://www.mlh.com/application/hack-days/new).
 {% endhint %}
 
 ## Start the Application
